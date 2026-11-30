@@ -1,0 +1,286 @@
+[
+  {
+    "booking_id": "TKT-17A16B57",
+    "booking_kind": "Unified Journey Ticket",
+    "origin": "Virar",
+    "destination": "Dadar",
+    "operators": [
+      "Mumbai Local"
+    ],
+    "legs": [
+      {
+        "leg_id": "Western Fast Local: Virar \u2192 Dadar (\u20b915)",
+        "mode": "Mumbai Local",
+        "operator": "Mumbai Local",
+        "line": "Western Fast Local",
+        "title": "Western Fast Local",
+        "instruction": "Board at Virar (Platform 3 / 4) \u2192 get off at Dadar",
+        "detail": "7 stops \u2022 91 min ride + 4 min wait \u2022 \u20b915",
+        "mins": 103.3,
+        "wait_mins": 4,
+        "fare_per_pax": 15,
+        "pred_delay": 8.2,
+        "crowd_pct": 85,
+        "crowd_label": "High crowd (85%)",
+        "backup_info": "Next train/service backup: 09:25 PM (if 09:21 PM missed)"
+      }
+    ],
+    "passengers": 1,
+    "rail_class": "Second",
+    "total_fare_inr": 15,
+    "passenger_name": "Daniel",
+    "mobile_number": "1234567890",
+    "issued_at": "30 Nov 2026, 09:18 PM IST",
+    "valid_from": "30 Nov 2026",
+    "valid_until": "01 Dec 2026"
+  },
+  {
+    "booking_id": "TKT-BCEF20C1",
+    "booking_kind": "Unified Journey Ticket",
+    "origin": "Dadar",
+    "destination": "Versova",
+    "operators": [
+      "Metro",
+      "Mumbai Local"
+    ],
+    "legs": [
+      {
+        "leg_id": "Western Fast Local: Dadar \u2192 Andheri (\u20b910)",
+        "mode": "Mumbai Local",
+        "operator": "Mumbai Local",
+        "line": "Western Fast Local",
+        "title": "Western Fast Local",
+        "instruction": "Board at Dadar (Platform 3 / 4) \u2192 get off at Andheri",
+        "detail": "2 stops \u2022 21 min ride + 4 min wait \u2022 \u20b910",
+        "mins": 33.6,
+        "wait_mins": 4,
+        "fare_per_pax": 10,
+        "pred_delay": 8.5,
+        "crowd_pct": 85,
+        "crowd_label": "High crowd (85%)",
+        "backup_info": "Next train/service backup: 08:49 PM (if 08:45 PM missed)"
+      },
+      {
+        "leg_id": "Metro 1 (Blue): Andheri \u2192 Versova (\u20b910)",
+        "mode": "Metro",
+        "operator": "Metro",
+        "line": "Metro 1 (Blue)",
+        "title": "Metro 1 (Blue)",
+        "instruction": "Board at Andheri (Elevated Concourse \u2022 Platform 1) \u2192 get off at Versova",
+        "detail": "3 stops \u2022 7 min ride + 4 min wait \u2022 \u20b910",
+        "mins": 13.3,
+        "wait_mins": 4,
+        "fare_per_pax": 10,
+        "pred_delay": 2.4,
+        "crowd_pct": 85,
+        "crowd_label": "High crowd (85%)",
+        "backup_info": "Next train/service backup: 09:30 PM (if 09:23 PM missed)"
+      }
+    ],
+    "passengers": 1,
+    "rail_class": "Second",
+    "total_fare_inr": 20,
+    "passenger_name": "Netra",
+    "mobile_number": "1234567890",
+    "issued_at": "30 Nov 2026, 08:42 PM IST",
+    "valid_from": "30 Nov 2026",
+    "valid_until": "01 Dec 2026"
+  },
+  {
+    "booking_id": "TKT-1A305FB9",
+    "booking_kind": "Unified Journey Ticket",
+    "origin": "Your location (Virar West)",
+    "destination": "R.A. Poddar College of Economics Playground",
+    "operators": [
+      "BEST Bus",
+      "Mumbai Local"
+    ],
+    "legs": [
+      {
+        "leg_id": "Walk/Feeder to Virar",
+        "mode": "BEST Bus",
+        "operator": "BEST",
+        "line": "BEST Bus Feeder",
+        "title": "BEST Bus to Virar",
+        "instruction": "1.69 km \u2022 about 6 min",
+        "detail": "Depart Your location (Virar West) at 08:26 PM \u2192 reach Virar",
+        "mins": 5.5,
+        "wait_mins": 0,
+        "fare_per_pax": 6,
+        "pred_delay": 0.0,
+        "crowd_pct": 30,
+        "crowd_label": "Low crowd",
+        "backup_info": "Continuous walk / frequent bus"
+      },
+      {
+        "leg_id": "Western Slow Local: Virar \u2192 Matunga Road (\u20b920)",
+        "mode": "Mumbai Local",
+        "operator": "Mumbai Local",
+        "line": "Western Slow Local",
+        "title": "Western Slow Local",
+        "instruction": "Board at Virar (Platform 3 / 4) \u2192 get off at Matunga Road",
+        "detail": "19 stops \u2022 96 min ride + 4 min wait \u2022 \u20b920",
+        "mins": 108.8,
+        "wait_mins": 4,
+        "fare_per_pax": 20,
+        "pred_delay": 8.3,
+        "crowd_pct": 85,
+        "crowd_label": "High crowd (85%)",
+        "backup_info": "Next train/service backup: 08:37 PM (if 08:33 PM missed)"
+      },
+      {
+        "leg_id": "Walk/Feeder to R.A. Poddar College of Economics Playground",
+        "mode": "BEST Bus",
+        "operator": "BEST",
+        "line": "BEST Bus Feeder",
+        "title": "BEST Bus to R.A. Poddar College of Economics Playground",
+        "instruction": "2.78 km \u2022 about 9 min",
+        "detail": "Arrive R.A. Poddar College of Economics Playground around 10:29 PM",
+        "mins": 9.0,
+        "wait_mins": 0,
+        "fare_per_pax": 6,
+        "pred_delay": 0.0,
+        "crowd_pct": 30,
+        "crowd_label": "Low crowd",
+        "backup_info": "Continuous walk / frequent bus"
+      }
+    ],
+    "passengers": 1,
+    "rail_class": "Second",
+    "total_fare_inr": 32,
+    "passenger_name": "Arya Kanavje",
+    "mobile_number": "1234567890",
+    "issued_at": "30 Nov 2026, 08:27 PM IST",
+    "valid_from": "30 Nov 2026",
+    "valid_until": "01 Dec 2026"
+  },
+  {
+    "booking_id": "TKT-E746FBEF",
+    "booking_kind": "Individual Mode Ticket",
+    "origin": "Your location (Lakhamasi Nappu Road, Matunga East)",
+    "destination": "Kannamwar Nagar",
+    "operators": [
+      "BEST Bus Feeder",
+      "Mumbai Local"
+    ],
+    "legs": [
+      {
+        "leg_id": "Central Slow Local: Matunga \u2192 Vikhroli (\u20b910)",
+        "mode": "Mumbai Local",
+        "operator": "Mumbai Local",
+        "line": "Central Slow Local",
+        "title": "Central Slow Local",
+        "instruction": "Board at Matunga (Platform 3 / 4) \u2192 get off at Vikhroli",
+        "detail": "5 stops \u2022 25 min ride + 4 min wait \u2022 \u20b910",
+        "mins": 33.4,
+        "wait_mins": 4,
+        "fare_per_pax": 10,
+        "pred_delay": 4.5,
+        "crowd_pct": 42,
+        "crowd_label": "Low crowd (42%)",
+        "backup_info": "Next train/service backup: 02:51 PM (if 02:47 PM missed)"
+      },
+      {
+        "leg_id": "Walk/Feeder to Kannamwar Nagar",
+        "mode": "BEST Bus Feeder",
+        "operator": "BEST",
+        "line": "BEST Bus Feeder",
+        "title": "BEST Bus Feeder to Kannamwar Nagar",
+        "instruction": "4.1 km \u2022 about 13 min",
+        "detail": "Arrive Kannamwar Nagar around 03:30 PM",
+        "mins": 13.3,
+        "wait_mins": 0,
+        "fare_per_pax": 6,
+        "pred_delay": 0.0,
+        "crowd_pct": 30,
+        "crowd_label": "Low crowd",
+        "backup_info": "Continuous walk / frequent feeder"
+      }
+    ],
+    "passengers": 1,
+    "rail_class": "Second",
+    "total_fare_inr": 16,
+    "passenger_name": "Pushkraj Gaikwad",
+    "mobile_number": "1234567890",
+    "issued_at": "30 Nov 2026, 02:40 PM IST",
+    "valid_from": "30 Nov 2026",
+    "valid_until": "01 Dec 2026"
+  },
+  {
+    "booking_id": "PASS-F0400C5F",
+    "booking_kind": "Monthly Pass",
+    "origin": "Churchgate",
+    "destination": "Virar",
+    "operators": [
+      "Mumbai Local"
+    ],
+    "legs": [
+      {
+        "operator": "Mumbai Local",
+        "mode": "Mumbai Local",
+        "leg_id": "Western Fast Local: Churchgate \u2194 Virar (Second Class)",
+        "fare_per_pax": 450
+      }
+    ],
+    "passengers": 1,
+    "rail_class": "Second",
+    "total_fare_inr": 450,
+    "passenger_name": "Pushkraj Gaikwad",
+    "mobile_number": "1234567890",
+    "issued_at": "30 Nov 2026, 01:46 PM IST",
+    "valid_from": "30 Nov 2026",
+    "valid_until": "30 Dec 2026"
+  },
+  {
+    "booking_id": "TKT-D626F17A",
+    "booking_kind": "Unified Journey Ticket",
+    "origin": "Virar",
+    "destination": "Vidyanagari (Kalina)",
+    "operators": [
+      "BEST Bus Feeder",
+      "Mumbai Local"
+    ],
+    "legs": [
+      {
+        "leg_id": "Western Slow Local: Virar \u2192 Santacruz (\u20b920)",
+        "mode": "Mumbai Local",
+        "operator": "Mumbai Local",
+        "line": "Western Slow Local",
+        "title": "Western Slow Local",
+        "instruction": "Board at Virar (Platform 3 / 4) \u2192 get off at Santacruz",
+        "detail": "15 stops \u2022 83 min ride + 4 min wait \u2022 \u20b920",
+        "mins": 91.9,
+        "wait_mins": 4,
+        "fare_per_pax": 20,
+        "pred_delay": 4.5,
+        "crowd_pct": 42,
+        "crowd_label": "Low crowd (42%)",
+        "backup_info": "Next train/service backup: 01:50 PM (if 01:46 PM missed)"
+      },
+      {
+        "leg_id": "Walk/Feeder to Vidyanagari (Kalina)",
+        "mode": "BEST Bus Feeder",
+        "operator": "BEST",
+        "line": "BEST Bus Feeder",
+        "title": "BEST Bus Feeder to Vidyanagari (Kalina)",
+        "instruction": "4.72 km \u2022 about 15 min",
+        "detail": "Arrive Vidyanagari (Kalina) around 03:31 PM",
+        "mins": 15.3,
+        "wait_mins": 0,
+        "fare_per_pax": 6,
+        "pred_delay": 0.0,
+        "crowd_pct": 30,
+        "crowd_label": "Low crowd",
+        "backup_info": "Continuous walk / frequent feeder"
+      }
+    ],
+    "passengers": 1,
+    "rail_class": "Second",
+    "total_fare_inr": 26,
+    "passenger_name": "Bhavika Khandekar",
+    "mobile_number": "9699360923",
+    "issued_at": "30 Nov 2026, 01:44 PM IST",
+    "valid_from": "30 Nov 2026",
+    "valid_until": "01 Dec 2026"
+  }
+]
